@@ -3,31 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sebastián Hernández | Productos con IA y Backend Java</title>
-<meta name="description" content="Desarrollador junior de productos con IA en Buenos Aires. Prompts, agentes, Python y backend con Java y Spring Boot. Estudiante de Ingeniería Informática en la UBA.">
-<meta property="og:title" content="Sebastián Hernández | Productos con IA y Backend Java">
-<meta property="og:description" content="Prompts, agentes de IA y backend con Java y Spring Boot.">
+<title>Sebastián Hernández | Software Developer, Backend y IA aplicada</title>
+<meta name="description" content="Software Developer junior en Buenos Aires. Backend con Java y Spring Boot, y orientación hacia IA aplicada con Python.">
+<meta name="theme-color" content="#050607">
+<link rel="canonical" href="https://sebastianhernandezdev.github.io/Portafolio/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230d0b1a'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%233fe0ff' font-family='monospace'>SH</text></svg>">
+<meta property="og:site_name" content="Sebastián Hernández">
+<meta property="og:title" content="Sebastián Hernández | Software Developer, Backend y IA aplicada">
+<meta property="og:description" content="Backend con Java y Spring Boot, y orientación hacia IA aplicada con Python. Buenos Aires.">
+<meta property="og:url" content="https://sebastianhernandezdev.github.io/Portafolio/">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<!-- Cuando tengas una imagen 1200x630 en img/og.png, agrega: <meta property="og:image" content="https://sebastianhernandezdev.github.io/Portafolio/img/og.png"> -->
+<meta name="twitter:card" content="summary">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230d0b1a'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%2319e6a1' font-family='monospace'>SH</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#top">Saltar al contenido / Skip to content</a>
 <div id="bar"></div>
 <header id="hd">
-  <a class="brand" href="#top">SH<span>/dev</span></a>
-  <nav id="nv">
+  <a class="brand" href="#top"><span>root@</span>sebastian<i>.dev</i></a>
+  <nav id="nv" aria-label="Principal">
     <a href="#what"></a><a href="#stack"></a><a href="#edu"></a><a href="#projects"></a><a href="#about"></a><a href="#contact"></a>
   </nav>
   <div class="ctl">
     <button id="lg" aria-label="Cambiar idioma / Change language">EN</button>
-    <button id="th" aria-label="Tema / Theme">◐</button>
-    <button id="bg" aria-label="Menu">☰</button>
+    <button id="th" aria-label="Tema claro u oscuro / Light or dark theme" aria-pressed="false">◐</button>
+    <button id="bg" aria-label="Menu" aria-expanded="false" aria-controls="nv">☰</button>
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 <section class="hero wrap">
   <div>
     <p class="badge"><i></i><span data-i="badge"></span></p>
@@ -36,16 +46,16 @@
     <p class="lead" data-i="lead"></p>
     <div id="heroSk" class="chips"></div>
     <div class="btns">
-      <a class="btn pri" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1-qolBg-ldW-svHHl_wDvJjClWhEtCGdT/view" data-i="cv"></a>
-      <a class="btn" target="_blank" rel="noopener" href="https://api.whatsapp.com/send/?phone=573204823503" data-i="talk"></a>
-      <a class="btn" target="_blank" rel="noopener" href="https://github.com/SebastianHernandezDev">GitHub</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/sebastian-david-hernandez-perez-fullstack/">LinkedIn</a>
+      <a class="btn pri" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1-qolBg-ldW-svHHl_wDvJjClWhEtCGdT/view" data-i="cv"></a>
+      <a class="btn" target="_blank" rel="noopener noreferrer" href="https://api.whatsapp.com/send/?phone=573204823503" data-i="talk"></a>
+      <a class="btn" target="_blank" rel="noopener noreferrer" href="https://github.com/SebastianHernandezDev">GitHub</a>
+      <a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/sebastian-david-hernandez-perez-fullstack/">LinkedIn</a>
     </div>
   </div>
   <div class="term" aria-label="Terminal">
-    <div class="tbar"><i></i><i></i><i></i><span>sebastian@portfolio</span></div>
-    <div id="tout" aria-live="polite"></div>
-    <label class="tline"><span class="p">$</span><input id="tin" autocomplete="off" spellcheck="false" aria-label="Terminal"></label>
+    <div class="tbar"><i></i><i></i><i></i><span>root@sebastian-dev: ~</span></div>
+    <div id="tout" role="log" aria-live="polite"></div>
+    <label class="tline"><span class="p">&gt;</span><input id="tin" autocomplete="off" spellcheck="false" aria-label="Terminal"></label>
   </div>
 </section>
 
@@ -68,6 +78,7 @@
   <h2 data-i="projT"></h2>
   <p class="sub" data-i="projS"></p>
   <div id="proj" class="grid"></div>
+  <div id="plan"></div>
 </section>
 
 <section class="wrap sec" id="about">
@@ -84,15 +95,16 @@
     <p data-i="ctaS"></p>
     <div class="btns">
       <a class="btn pri" href="mailto:ssshernandezperez@gmail.com">ssshernandezperez@gmail.com</a>
-      <a class="btn" target="_blank" rel="noopener" href="https://api.whatsapp.com/send/?phone=573204823503">WhatsApp</a>
+      <a class="btn" target="_blank" rel="noopener noreferrer" href="https://api.whatsapp.com/send/?phone=573204823503">WhatsApp</a>
     </div>
   </div>
 </section>
+<noscript><section class="wrap sec"><h2>Sebastián Hernández</h2><p>Software Developer junior (backend y IA aplicada) en Buenos Aires. Java, Spring Boot, JWT, PostgreSQL, Docker. Ingreso a Ingeniería Informática, UBA (CBC).</p><p><a href="https://github.com/SebastianHernandezDev">GitHub</a> · <a href="https://www.linkedin.com/in/sebastian-david-hernandez-perez-fullstack/">LinkedIn</a> · <a href="mailto:ssshernandezperez@gmail.com">ssshernandezperez@gmail.com</a></p><p>Activa JavaScript para ver proyectos y stack completos.</p></section></noscript>
 </main>
 
 <footer class="wrap foot">
   <span>© 2026 Sebastián Hernández</span>
-  <span><a target="_blank" rel="noopener" href="https://github.com/SebastianHernandezDev">GitHub</a> &nbsp; <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/sebastian-david-hernandez-perez-fullstack/">LinkedIn</a></span>
+  <span><a target="_blank" rel="noopener noreferrer" href="https://github.com/SebastianHernandezDev">GitHub</a> &nbsp; <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/sebastian-david-hernandez-perez-fullstack/">LinkedIn</a></span>
 </footer>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
