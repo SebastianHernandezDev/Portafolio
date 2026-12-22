@@ -85,3 +85,4 @@ h3{font-size:1.05rem;margin-bottom:12px}
 .plan-h{margin:48px 0 0;font:600 .8rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
 #plan .card{margin-top:14px;max-width:640px}
 .steps{list-style:none;counter-reset:s;display:grid;gap:4px;font:.84rem var(--mono);color:var(--mu)}.steps li::before{counter-increment:s;content:counter(s) "_";color:var(--c);margin-right:8px}
+.steps{padding-left:0;margin:14px 0}.steps li:not(.ok)::before{color:var(--mu)}.steps li.ok{color:var(--tx)}.steps li.ok::before{content:"\2713"}

@@ -23,14 +23,13 @@ function render(){
   fill('#svc',l.svc.map(([t,d,v])=>card(v?'soon':'',[h('span',{class:'tag',text:l.lv[v?2:0]}),h('h3',{text:t}),h('p',{text:d})])));
   fill('#stackG',l.stack.map(s=>card(s.lv===0?'hl':s.lv===2?'soon':'',[h('span',{class:'tag',text:l.lv[s.lv]}),h('h3',{text:s.t}),tags(s.a)])));
   fill('#eduL',l.edu.map(([t,d])=>h('div',{},[h('h3',{text:t}),h('p',{text:d})])));
-  fill('#proj',l.projects.map(p=>card(p.hl?'hl':'',[
+  fill('#proj',l.projects.map(p=>card(p.hl?'hl':p.soon?'soon':'',[
     h('span',{class:'tag',text:p.tag}),h('h3',{text:p.n}),
     p.pb&&h('p',{},[h('b',{text:l.pbl+': '}),p.pb]),h('p',{text:p.d}),
-    p.me&&h('p',{class:'me'},[h('b',{text:l.rl+': '}),p.me]),tags(p.s),
-    h("div",{class:"links"},p.links?p.links.map(([t,u])=>ext(u.startsWith("http")?u:GH+u,t)):[ext(GH+p.gh,l.ghb),p.demo&&ext(p.demo,l.demo)])])));
-  const q=l.plan;
-  fill('#plan',[h('h3',{class:'plan-h',text:l.planT}),card('soon',[h('span',{class:'tag',text:q.tag}),h('h3',{text:q.n}),h('p',{text:q.d}),
-    h('ol',{class:'steps'},q.steps.map(s=>h('li',{text:s}))),tags(q.s),h('p',{class:'me',text:q.st})])]);
+    p.me&&h('p',{class:'me'},[h('b',{text:l.rl+': '}),p.me]),
+    p.steps&&h('ol',{class:'steps'},p.steps.map(([t,ok])=>h('li',{class:ok?'ok':'',text:t}))),tags(p.s),
+    p.st&&h('p',{class:'me',text:p.st}),
+    (p.links||p.gh)&&h("div",{class:"links"},p.links?p.links.map(([t,u])=>ext(u.startsWith("http")?u:GH+u,t)):[ext(GH+p.gh,l.ghb),p.demo&&ext(p.demo,l.demo)])])));
   fill('#aboutTxt',l.aboutTxt.map(t=>h('p',{text:t})));
   fill('#soft',l.soft.map(t=>h('span',{text:t})));
   observe();
@@ -56,7 +55,7 @@ const cmds={
   help:()=>L().t.help,
   whoami:()=>L().t.who,
   skills:()=>L().stack.map(s=>`[${L().lv[s.lv]}] ${s.t}: ${s.a.join(', ')}`),
-  projects:()=>L().projects.map(p=>`- ${p.n}: ${p.links?p.links[0][1]:GH+p.gh}`),
+  projects:()=>L().projects.map(p=>`- ${p.n}: ${p.links?p.links[0][1]:p.gh?GH+p.gh:p.tag}`),
   contact:()=>L().t.contact,
   lang:()=>{setLang(lang==='es'?'en':'es');return L().t.lang},
   clear:()=>{out.replaceChildren();return[]}
