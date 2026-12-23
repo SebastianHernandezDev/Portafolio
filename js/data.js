@@ -17,7 +17,7 @@ es:{
  stackT:"Stack",
  stack:[{lv:0,t:"Backend",a:["Java","Spring Boot","Spring Security","JWT","JPA / Hibernate","Spring WebFlux","APIs REST"]},{lv:0,t:"Datos y herramientas",a:["MySQL","PostgreSQL","Docker","Git y GitHub","Postman","JUnit","Mockito"]},{lv:0,t:"Frontend",a:["HTML","CSS","JavaScript","Bootstrap","Diseño responsive"]},{lv:1,t:"Menos profundidad",a:["MongoDB (proyectos de práctica)","Trello","Jira"]},{lv:2,t:"Aprendiendo ahora",a:["Python","FastAPI","SQLAlchemy","Pydantic","pytest","APIs de LLM","Prompt engineering","Claude Code","Automatización"]}],
  eduT:"Formación",
- edu:[["Ingeniería en Informática","Universidad de Buenos Aires (UBA), CBC | En curso"],["Bootcamp Full Stack Java","Generation Colombia | Sep 2025"],["Técnico en Sistemas","Formación vinculada al SENA | Dic 2022"],["Fundamentos de Programación, módulo 1","Misión TIC 2022, MinTIC y Universidad Tecnológica de Pereira | Dic 2021"]],
+ edu:[["Ingeniería en Informática","Universidad de Buenos Aires (UBA), CBC | En curso"],["Bootcamp Full Stack Java","Generation Colombia | Sep 2025"],["Técnico en Sistemas","Formación vinculada al SENA | Nov 2022"],["Fundamentos de Programación, módulo 1","Misión TIC 2022, MinTIC y Universidad Tecnológica de Pereira | Dic 2021"]],
  projT:"Proyectos",projS:"Un proyecto publicado, que podés probar, y uno en curso con Python e IA.",
  pbl:"Problema",rl:"Mi parte",ghb:"Código",demo:"Demo",
  projects:[
@@ -46,7 +46,7 @@ en:{
  stackT:"Stack",
  stack:[{lv:0,t:"Backend",a:["Java","Spring Boot","Spring Security","JWT","JPA / Hibernate","Spring WebFlux","REST APIs"]},{lv:0,t:"Data and tools",a:["MySQL","PostgreSQL","Docker","Git and GitHub","Postman","JUnit","Mockito"]},{lv:0,t:"Frontend",a:["HTML","CSS","JavaScript","Bootstrap","Responsive design"]},{lv:1,t:"Less depth",a:["MongoDB (practice projects)","Trello","Jira"]},{lv:2,t:"Learning now",a:["Python","FastAPI","SQLAlchemy","Pydantic","pytest","LLM APIs","Prompt engineering","Claude Code","Automation"]}],
  eduT:"Education",
- edu:[["Computer Engineering","University of Buenos Aires (UBA), CBC | In progress"],["Full Stack Java bootcamp","Generation Colombia | Sep 2025"],["Systems Technician","Training linked to SENA | Dec 2022"],["Programming Fundamentals, module 1","Misión TIC 2022, Ministry of ICT and Technological University of Pereira | Dec 2021"]],
+ edu:[["Computer Engineering","University of Buenos Aires (UBA), CBC | In progress"],["Full Stack Java bootcamp","Generation Colombia | Sep 2025"],["Systems Technician","Training linked to SENA | Nov 2022"],["Programming Fundamentals, module 1","Misión TIC 2022, Ministry of ICT and Technological University of Pereira | Dec 2021"]],
  projT:"Projects",projS:"One live project you can try, and one in progress with Python and AI.",
  pbl:"Problem",rl:"My part",ghb:"Code",demo:"Demo",
  projects:[
